@@ -1,0 +1,92 @@
+LMS - Onboarding
+	Kickoff
+		Case Story
+			-Solutize - Botelo solution
+
+
+Business central
+	-On Prem
+	-SaaS Cloud
+
+	*Cloud first 
+		- Updates first at cloud: Wave1 Wave2 MAJOR releases each year. MAJOR Release can contain BREAKING CHANGES
+			-april
+			-november 
+		- Minor releases - in between Wave1,2. Cumulitive updates
+		- Hot Fixes - in between Minor releases.
+	
+	Common Data Service - CDS
+		Azure: VM's, ...
+		Power suite: Power automete(Flow)
+			     Power BI
+		             Power App(s)
+		             Power Virtual Agents - chatbots
+
+		             CDM: Common Data Model
+				ERP, CRM - these have MASTER DATA (cUSTOMERS, iTEMS, vENDOrs...), this master data is the cdm that can be connected to ERP, CRM ...
+				-can create custom tables
+				-can integrate to Power
+				-BUSINESS CENTRAL uses this
+	
+	*Can go from Prem to Cloud
+
+
+M365 Trial account creation
+
+Data Migration - Assisted setup:
+	
+	"tell me" - assisted setup - migrate business data
+			1 download excel template
+			2 settings - assign templates (set default values for some fields)
+
+
+Business central arhcitecture:
+	- Apps = Extension
+	- PTE - per teneant extension
+	- Add-Ons, Embed apps ==> AppSource - create add on that can be globally used by different people. (Checked by MS before deploying to AppSource)
+
+	- business api. web services SOAP/ODATA, REST
+	- accountant hub
+	- office365
+
+	-Services (AppSource)
+
+        -     All previous stands on AZURE
+
+
+
+VS Code 
+	Popular extensions
+		AZ AL Dev Tools/AL Code Outline (Andrzej Zwierzchowski)
+		AL Object Designer (Márton Sági)
+		waldo's CRS AL Language Extension (waldo)
+		Docker (Microsoft)
+		GitLens (Eric Amodio)
+		Insert GUID (Heath Stewart)
+
+What is a sandbox and extension
+	- Saas Extension can only be published to sandbox
+	- Saas VSCode can only connect to sandbox	
+	- OnPrem - can connect to production
+
+	Create sandbox:
+		-"Tellme"
+		-Admin Center --> New: name, type: sanbox, version: (possible to select preview sandbox), 
+
+	*Company badge - Company info - Can add 4 letters to screen
+	
+	In sandbox you can DESIGN
+
+What is extension
+	VS+AL+Symbols.app => (Compile).app
+
+	-programming model
+
+Launch.json
+	about server
+
+App.json
+	about app
+	
+
+	

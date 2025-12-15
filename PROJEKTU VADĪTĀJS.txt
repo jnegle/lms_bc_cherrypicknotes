@@ -1,0 +1,31 @@
+PROJEKTU VADĪTĀJS
+- Jauns projekts -> LP Projekta karte 
+		-> Produkta karte
+			- Vispārējā informācija
+				*Produkta veida kods - Template ( HC, SC, Flexi ...), kas samet produkta paramatrus - Piemēram HC: VISPARIGIE, IEKSLAPAS, VAKS, VAKA PAPE, PRIEKSLAPA PECLAPA
+
+			- Kalkulācija
+
+			
+			Action - Uzstādīt statusu ... 
+
+TEHNOLOGS, TAMETAJS, FORMETAJS
+
+ Tehnologu aktivitātes - 
+	Repro - Apstiprināt failus
+	Tehnologi - pievienot izklajuma failus un statuss = Apstiprinats
+
+	Formētājs - Apstrāde - Darblapa
+
+					
+
+
+
+
+
+
+
+
+
+--------------------
+PR0001303

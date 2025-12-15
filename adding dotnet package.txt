@@ -1,0 +1,2 @@
+adding dotnet package: 
+	- launch.json and app.json must include "target":"OnPrem"
